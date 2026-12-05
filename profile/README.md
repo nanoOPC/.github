@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nanoOPC/.github/main/profile/assets/nanoopc-logo.png" width="104" height="104" alt="nanoOPC logo">
+  <img src="https://raw.githubusercontent.com/nanoOPC/.github/main/profile/assets/nanoopc-pixel-mask.png" width="104" height="104" alt="nanoOPC pixel-art theatre mask logo">
 </p>
 
 <h1 align="center">nanoOPC</h1>
